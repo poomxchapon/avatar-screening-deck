@@ -73,6 +73,8 @@
   @keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
   .uvwrap{margin-top:20px;max-width:760px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
   .uvcap{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+  .uvsrc{font-size:11px;color:var(--dim);margin-top:9px;line-height:1.5}
+  .uvsrc a{color:var(--c);text-decoration:none} .uvsrc a:hover{text-decoration:underline}
   .reveal{opacity:0;transform:translateY(32px) scale(.97);filter:blur(6px);
     transition:opacity .6s cubic-bezier(.2,.75,.2,1),transform .6s cubic-bezier(.2,.75,.2,1),filter .6s ease}
   .reveal.show{opacity:1;transform:none;filter:none}
@@ -142,6 +144,7 @@
         <circle cx="655" cy="34" r="5" fill="#38bdf8"/><text x="588" y="26" fill="#38bdf8" font-size="12" font-family="monospace">real face</text>
       </svg>
       <div class="uvcap" data-i18n="s4c">We like an avatar more as it looks more human. But just before it looks fully human, it suddenly feels <b style="color:var(--p)">creepy</b>. That drop is the uncanny valley.</div>
+      <div class="uvsrc" data-i18n="s4src">Curve adapted from Masahiro Mori (1970), &ldquo;The Uncanny Valley&rdquo;, translated by Mori, MacDorman &amp; Kageki (2012), <i>IEEE Robotics &amp; Automation Magazine</i> 19(2), 98&ndash;100. <a href="https://ieeexplore.ieee.org/document/6213238" target="_blank" rel="noopener">ieeexplore.ieee.org/document/6213238</a></div>
     </div>
     <div class="feat" style="margin-top:18px">
       <div class="f" data-i18n="s4f1"><b>A cartoon feels safe</b><span>A cartoon avatar stays in the comfortable zone. A near-real face can fall into the valley.</span></div>
@@ -300,6 +303,7 @@
       "s4k":"สมจริงกว่า ไม่ได้ดีกว่าเสมอ",
       "s4h":"<span class=\"grad\">หุบเหวความหลอน</span>",
       "s4c":"เราชอบ avatar มากขึ้นเมื่อมันดูเหมือนคนขึ้น แต่พอเกือบเหมือนคนจริง จู่ ๆ มันกลับ<b style=\"color:var(--p)\">ดูน่าขนลุก</b> จุดที่ดิ่งลงนั่นคือหุบเหวความหลอน",
+      "s4src":"กราฟดัดแปลงจาก Masahiro Mori (1970), “The Uncanny Valley”, แปลโดย Mori, MacDorman และ Kageki (2012), <i>IEEE Robotics &amp; Automation Magazine</i> 19(2), 98–100. <a href=\"https://ieeexplore.ieee.org/document/6213238\" target=\"_blank\" rel=\"noopener\">ieeexplore.ieee.org/document/6213238</a>",
       "s4f1":"<b>การ์ตูนรู้สึกปลอดภัย</b><span>avatar การ์ตูนอยู่ในโซนสบายใจ ส่วนหน้าที่เกือบเหมือนคนจริงอาจตกลงหุบเหว</span>",
       "s4f2":"<b>สมจริงเกินไป ทำร้ายความจริงใจ</b><span>เมื่อ avatar ดูเหมือนคนมาก คนมักตอบแบบปลอดภัย จริงน้อยลง กับคำถามอ่อนไหว</span>",
       "s4f3":"<b>เราเลยทดสอบทั้ง 3 แบบ</b><span>หน้าที่สมจริงสุดอาจไม่ใช่ตัวที่ดีสุดสำหรับการคัดกรองแบบเปิดใจจริง เราเลยเทียบ หน้าคนจริง การ์ตูน และเสียง</span>",
